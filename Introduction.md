@@ -1,0 +1,1 @@
+The crypto industry is rapidly evolving, with new projects and scams popping up every day. Investors are struggling to navigate this complex landscape and make informed decisions. That's where LineTech comes in. We are committed to enhancing transparency and security in the crypto industry by providing a comprehensive and reliable platform for investors and enthusiasts.
